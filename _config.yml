@@ -31,7 +31,7 @@ search:
 # "Edit this page on GitHub" link under every page
 gh_edit_link: true
 gh_edit_link_text: "Edit this page on GitHub"
-gh_edit_repository: "https://github.com/sugar0ats/pd-wiki"
+gh_edit_repository: "https://github.com/zcheng10/pd-wiki"
 gh_edit_branch: "main"
 gh_edit_view_mode: "edit"
 
